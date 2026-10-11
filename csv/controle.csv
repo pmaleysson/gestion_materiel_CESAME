@@ -1,0 +1,120 @@
+Cle primaire;Controleur;Date;Code materiel;Type;Commentaire
+1;pmaleysson;46010;01-01-001;periodique;RAS
+2;pmaleysson;46010;01-01-002;periodique;Remeusrée à 57m
+3;pmaleysson;46010;01-01-003;periodique;Remesurée à 44m
+4;pmaleysson;46010;01-01-005;periodique;Remesurée à 33m
+5;pmaleysson;46010;01-01-006;periodique;Remesurée à 30m
+6;pmaleysson;46010;01-01-007;periodique;RAS
+7;pmaleysson;46010;01-01-008;periodique;Remesurée à 18m
+8;pmaleysson;46010;01-01-009;periodique;RAS
+9;pmaleysson;46011;01-01-010;periodique;RAS
+10;pmaleysson;46011;01-01-011;periodique;Remesurée à 19m
+11;pmaleysson;46011;01-01-012;periodique;RAS
+12;pmaleysson;46011;01-01-013;periodique;RAS
+13;pmaleysson;46011;01-01-014;periodique;RAS
+14;pmaleysson;46011;01-01-015;periodique;RAS
+15;pmaleysson;46011;01-01-016;periodique;Remesurée à 65m
+16;pmaleysson;46011;01-01-017;periodique;Remesurée à 60m
+17;pmaleysson;46011;01-01-018;periodique;Remesurée à 82m
+18;pmaleysson;46011;01-01-019;periodique;Remesurée à 95m
+19;pmaleysson;46011;01-01-020;periodique;Issue de la corde 01-01-020, recoupée à 20m
+20;pmaleysson;46011;01-01-021;periodique;Issue de la corde 01-01-020, recoupée à 30m
+21;pmaleysson;46011;01-01-022;periodique;Issue de la corde 01-01-020, recoupée à 16m
+22;pmaleysson;46011;01-01-023;periodique;Issue de la corde 01-01-020, recoupée à 20m
+23;pmaleysson;46011;01-01-024;periodique;Remesurée à 55m
+24;pmaleysson;46011;01-01-025;periodique;Remesurée à 18m
+25;pmaleysson;46011;01-01-026;periodique;Remesurée à 70m
+26;pmaleysson;46011;01-01-027;periodique;Remesurée à 44m
+27;pmaleysson;46011;01-01-028;periodique;RAS
+28;pmaleysson;46011;01-01-029;periodique;Corde vitirfiée, recoupée à 34m
+29;pmaleysson;46011;01-01-030;periodique;Corde vitirfiée, recoupée à 28m
+30;pmaleysson;46011;01-01-031;periodique;Remesurée à 73m
+31;pmaleysson;46010;01-02-001;periodique;Remesurée à 49m
+32;pmaleysson;46010;01-02-002;periodique;Remesurée à 29m
+33;pmaleysson;46010;01-02-003;periodique;RAS
+34;pmaleysson;46010;01-02-004;periodique;Remesurée à 45m
+35;pmaleysson;46011;02-01-001;periodique;RAS
+36;pmaleysson;46010;02-01-002;periodique;RAS
+37;pmaleysson;46011;02-01-003;periodique;RAS, bon état
+38;pmaleysson;46011;02-01-004;periodique;RAS, bon état
+39;pmaleysson;46010;02-01-007;peridoique;1 Basic au rebut pour chute - Basic restant RAS
+40;pmaleysson;46011;02-02-001;periodique;1 au rebut, reste ok
+41;pmaleysson;46010;02-02-003;periodique;RAS
+42;pmaleysson;46010;02-03-001;periodique;RAS
+43;lbouvier;46011;02-03-003;periodique;RAS
+44;lbouvier;46011;02-03-004;periodique;RAS
+45;lbouvier;46011;02-03-005;periodique;RAS
+46;pmaleysson;46010;02-03-006;periodique;RAS
+47;lbouvier;46011;02-03-007;periodique;RAS
+48;lbouvier;46011;02-03-008;periodique;RAS
+49;lbouvier;46011;02-03-009;periodique;RAS
+50;lbouvier;46011;02-03-010;periodique;RAS
+51;lbouvier;46011;02-03-011;periodique;RAS
+52;lbouvier;46011;02-03-012;periodique;RAS
+53;pmaleysson;45654;02-04-001;periodique;RAS
+54;pmaleysson;46010;02-04-002;periodique;RAS
+55;pmaleysson;46010;02-04-003;periodique;RAS
+56;lbouvier;46011;02-04-004;periodique;RAS
+57;lbouvier;46011;02-04-005;periodique;RAS
+59;lbouvier;46011;02-04-007;periodique;RAS
+60;pmaleysson;46010;02-04-008;periodique;RAS
+61;lbouvier;46011;02-04-009;periodique;RAS
+62;pmaleysson;46011;02-04-012;periodique;RAS
+63;pmaleysson;46010;02-05-001;periodique;RAS
+64;pmaleysson;46010;02-06-001;periodique;RAS
+65;pmaleysson;46010;02-06-002;periodique;RAS
+66;pmaleysson;46011;03-01-001;periodique;RAS
+67;pmaleysson;46011;03-01-002;periodique;RAS
+68;pmaleysson;46011;03-01-003;periodique;RAS
+69;pmaleysson;46011;03-01-004;periodique;RAS
+70;pmaleysson;46011;03-01-005;periodique;RAS
+71;pmaleysson;46011;03-01-006;periodique;RAS
+72;pmaleysson;46011;03-01-008;periodique;RAS
+73;pmaleysson;46011;03-01-009;periodique;RAS
+74;pmaleysson;46011;03-02-001;periodique;RAS
+75;lvalentin;45281;03-03-001;periodique;Mise en cicru de 25 plaquettes (facture 20231219)
+76;pmaleysson;46011;03-04-001;periodique;4 perdues, reste OK
+77;lvalentin;45281;03-05-001;periodique;22 AS en circu
+78;pmaleysson;46011;03-06-001;periodique;RAS
+79;pmaleysson;46011;04-01-001;periodique;RAS
+80;pmaleysson;46010;04-01-002;periodique;RAS
+81;pmaleysson;46010;04-01-003;periodique;RAS
+82;pmaleysson;46010;04-01-004;periodique;RAS
+83;pmaleysson;46010;04-01-005;periodique;RAS
+84;pmaleysson;46010;04-01-006;periodique;RAS
+85;pmaleysson;46010;04-01-007;periodique;RAS
+86;pmaleysson;46010;04-01-008;periodique;RAS
+87;pmaleysson;46011;04-02-001;periodique;RAS
+88;pmaleysson;46011;04-02-002;periodique;RAS
+89;pmaleysson;46011;04-02-003;periodique;RAS
+90;pmaleysson;46011;04-02-005;periodique;RAS
+91;pmaleysson;46011;04-02-004;periodique;RAS
+92;pmaleysson;46011;02-04-006;periodique;RAS
+93;pmaleysson;46011;04-02-007;periodique;2 pertes, reste ok
+94;pmaleysson;46011;04-02-008;periodique;RAS
+95;pmaleysson;46011;04-02-009;periodique;RAS
+96;pmaleysson;46011;04-02-010;periodique;RAS
+98;lbouvier;46011;04-02-012;periodique;RAS
+99;lbouvier;46011;04-02-013;periodique;RAS
+100;lbouvier;46011;04-02-014;periodique;RAS
+101;pmaleysson;46011;04-03-001;periodique;RAS, tous ok
+102;pmaleysson;46010;04-03-002;periodique;RAS
+103;pmaleysson;46011;04-04-001;periodique;RAS
+104;pmaleysson;46011;05-01-001;periodique;RAS
+105;pmaleysson;46011;05-01-002;periodique;RAS
+106;pmaleysson;46010;05-03-001;periodique;RAS - Tous présents et ok
+107;pmaleysson;46011;05-04-001;periodique;RAS
+108;pmaleysson;46010;02-04-001;periodique;1 casque rebut (coque fissurée) - 1 casque ok
+109;lvalentin;45374;03-03-001;exceptionnel;Mise en circu de 10 plaquettes (facture 20240207)
+110;lvalentin;45374;03-05-001;periodique;10 nouveaux as gravé et mis en circulation facture 20240207
+111;bhamm;45506;03-03-001;exceptionnel;Mise en circu de 20 plaquettes (facture 20240726)
+112;bhamm;45506;03-05-001;periodique;15 nouveaux as gravé et mis en circulation facture 20240726
+113;pmaleysson;45626;03-03-001;exceptionnel;Mise en circu de 30 plaquettes (facture 20241113)
+114;pmaleysson;45626;03-05-001;periodique;15 AS mise en circu facture 20241113
+115;lbouvier;45654;03-03-001;periodique;3 pertes
+116;pmaleysson;45654;03-05-001;periodique;2 perte
+117;pmaleysson;45837;03-03-001;exceptionnel;Mise en circu de 30 plaquettes (facture 20250620)
+118;pmaleysson;46012;03-05-001;periodique;4 perte
+119;pmaleysson;46011;03-03-001;periodique;1 plaquette retrouvée, toutes ok
+120;pmaleysson;46172;01-01-018;exceptionnel;corde recoupee a 41m, trace de marqueur au milieu
+121;pmaleysson;46172;01-01-032;exceptionnel;Issue de 01-01-018, trace de marqueur au milieu

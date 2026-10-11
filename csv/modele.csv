@@ -1,0 +1,42 @@
+Cle primaire;Code modele;Fabriquant;Modele;Duree de vie;Marquage ce;Type materiel
+1;0101a0001;petzl;push 9mm;10;1;corde type b
+2;0101b0002;courant;ultima 9mm;8;1;corde type b
+3;0101c0003;beal;spelenium 8,5mm;10;1;corde type b
+4;0101d0004;cousin;explo 8.5mm;10;1;corde type b
+5;0101e0005;courant;equirial 9mm;8;1;corde type b
+6;0101f0006;beal;spelenium 9mm;10;1;corde type b
+7;0102a0001;beal;spelenium 8mm;10;1;cordelette
+8;0102b0002;petzl;caving line 7mm;10;1;cordelette
+9;0201a0001;petzl;basic;;1;bloqueur
+10;0201b0002;petzl;croll;;1;bloqueur
+11;0202a0001;petzl;simple;;0;descendeur
+12;0203a0001;alp design;compact;10;1;harnais
+13;0203b0002;petzl;ousititi;10;1;harnais
+14;0203c0003;av;muruck;10;1;harnais
+15;0204a0001;petzl;boreo;10;1;casque
+16;0204b0002;petzl;panga;10;1;casque
+17;0204c0003;beal;mercury;10;1;casque
+18;0204d0004;petzl;picchu;10;0;casque
+19;0205a0001;beal;joker 9,1mm;10;1;longe
+20;0206a0001;petzl;omni screw-lock;;1;mavc
+21;0301a0001;beal;dyneema 5mm;10;0;cordelette dyneema
+22;0302a0001;beal;verdon;10;0;sangle a frotter
+23;0303a0001;petzl;coudee;;0;plaquette coudee
+24;0304a0001;petzl;vrillees;;0;plaquette vrillee
+25;0305a0001;av;as;;0;amarrage souple
+26;0306a0001;petzl;clown;;0;plaquette clown
+27;0401a0001;camp;nano;;1;mousqueton droit
+28;0401b0002;ct;lime;;1;mousqueton droit
+29;0401c0003;petzl;spirit;;1;mousqueton droit
+30;0401d0004;ct;aerial;;1;mousqueton droit
+31;0401e0005;camp;orbit;;1;mousqueton droit
+32;0402a0001;ct;lime;;1;mousqueton virolle
+33;0402b0002;camp;orbit;;1;mousqueton virolle
+34;0403a0001;petzl;amd;;1;mousqueton autolock
+35;0403b0002;ct;oval twist lock;;1;mousqueton autolock
+36;0404a0001;petzl;speedy;;1;maillon rapide
+37;0501a0001;petzl;fixe;;1;poulie
+38;0501b0002;petzl;tandem speed;;1;poulie
+39;0502a0001;petzl;micro traxion;;1;poulie bloqueur
+40;0503a0001;petzl;pulse 8mm;;1;pulse
+41;0504a0001;simond;chock;;0;coinceur

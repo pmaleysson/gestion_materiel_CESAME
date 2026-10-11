@@ -1,0 +1,71 @@
+Cle primaire;Controleur;Date;Code materiel;En service;Nouveau;Perte;Rebut;Commentaire;Facture
+1;pmaleysson;46011;02-01-001;6;;;;;
+2;pmaleysson;45654;02-01-002;2;;;;;
+3;pmaleysson;46011;02-01-005;3;;;;;
+4;pmaleysson;46011;02-01-006;2;;;;;
+5;pmaleysson;45654;02-01-007;2;;;;;
+6;pmaleysson;45654;02-02-001;9;;;;;
+7;pmaleysson;45654;02-02-003;5;;;;;
+8;pmaleysson;46010;02-03-001;2;;;;;
+9;pmaleysson;45654;02-03-006;2;;;;;
+10;pmaleysson;45374;02-04-001;2;;;;;
+11;pmaleysson;46010;02-04-002;2;;;;;
+12;pmaleysson;46010;02-04-003;2;;;;;
+13;pmaleysson;45654;02-05-001;13;;;;;
+14;pmaleysson;45654;02-06-001;9;;;;;
+15;pmaleysson;45654;02-06-002;2;;;;;
+16;pmaleysson;45654;03-01-001;15;;;;;
+17;pmaleysson;46011;03-01-002;5;;;;;
+18;pmaleysson;46011;03-01-003;10;;;;;
+19;pmaleysson;46011;03-01-004;25;;;;;
+20;pmaleysson;46011;03-01-005;5;;;;;
+21;pmaleysson;45654;03-01-006;22;;;;;
+22;pmaleysson;46011;03-01-007;20;;;;;
+23;pmaleysson;46011;03-01-008;8;;;;;
+24;pmaleysson;46011;03-01-009;4;;;;;
+25;pmaleysson;46011;03-02-001;7;;;;;
+26;lvalentin;45281;03-03-001;66;;;;Mise en circu de 25 plaquettes;20231219
+27;pmaleysson;45654;03-04-001;32;;;;;
+28;lvalentin;45281;03-05-001;22;;;;22 AS en circu;
+29;pmaleysson;45840;04-01-001;30;;;;;
+30;pmaleysson;46010;04-01-002;6;;;;;
+31;pmaleysson;46010;04-01-003;4;;;;;
+32;pmaleysson;46010;04-01-004;18;;;;;
+33;pmaleysson;46010;04-01-005;3;;;;;
+34;pmaleysson;46010;04-01-006;1;;;;;
+35;pmaleysson;46010;04-01-007;4;;;;;
+36;pmaleysson;46010;04-01-008;1;;;;;
+37;pmaleysson;46011;04-02-001;16;;;;;
+38;pmaleysson;46010;04-02-006;27;;;;;
+39;pmaleysson;45654;04-02-007;42;;;;;
+40;pmaleysson;46011;04-02-008;4;;;;;
+41;pmaleysson;46011;04-02-010;2;;;;;
+42;pmaleysson;46011;04-02-013;4;;;;;
+43;pmaleysson;46011;04-03-001;9;;;;;
+44;pmaleysson;45654;04-03-002;4;;;;;
+45;pmaleysson;46011;04-04-001;4;;;;;
+46;pmaleysson;46011;05-01-001;2;;;;;
+47;pmaleysson;45987;05-03-001;6;;;;;
+48;pmaleysson;46011;05-04-001;7;;;;;
+49;lvalentin;45374;03-03-001;76;10;;;Mise en circu de 10 plaquettes;20240207
+50;bhamm;45506;03-03-001;96;20;;;Mise en circu de 20 plaquettes;20240726
+51;pmaleysson;45626;03-03-001;126;30;;;Mise en circu de 30 plaquettes;20241113
+52;lbouvier;45654;03-03-001;123;;3;;3 pertes;
+53;pmaleysson;45837;03-03-001;153;30;;;Mise en circu de 30 plaquettes;20250620
+54;pmaleysson;46011;03-03-001;154;;-1;;1 plaquette retrouvée;
+55;pmaleysson;46010;02-04-001;1;;;1;1 rebut;
+56;pmaleysson;46010;02-01-007;1;;;1;1 rebut;
+57;pmaleysson;46011;02-02-001;8;;;1;1 rebut, rest ok;
+58;pmaleysson;46011;03-04-001;28;;4;;4 pertes, rest ok;
+59;lvalentin;45374;03-05-001;32;10;;;10 nouveaux as gravé et mis en circulation;20240207
+60;bhamm;45506;03-05-001;45;15;;;15 nouveaux as gravé et mis en circulation;20240726
+61;pmaleysson;45626;03-05-001;60;15;;;15 nouveaux as gravé et mis en circulation;20241113
+62;pmaleysson;45654;03-05-001;58;;2;;;
+63;pmaleysson;46012;03-05-001;54;;4;;;
+65;pmaleysson;45654;02-04-008;2;;;;;
+66;pmaleysson;46011;03-06-001;28;;;;;
+67;pmaleysson;46011;04-02-012;3;;;;;
+68;pmaleysson;46011;04-02-005;21;;;;;
+69;pmaleysson;46011;04-02-004;4;;;;;
+70;pmaleysson;46011;04-02-007;40;;2;;;
+71;pmaleysson;46011;04-02-014;4;;;;;
