@@ -1,135 +1,147 @@
 Cle primaire;Redacteur;Date redaction;Code materiel;Code modele;Code facture;Date fabrication;Date mise en service;Date rebut;Gestion lot;Marquage;Lot;Ref fabriquant;Longueur;Commentaire;Statut
-1;pmaleysson;45838;01-01-001;0101c0003;20241114;45292;28/12/2024;49306;0;scotch jaune + 12/24 - type b - ces - 001 - 70m;;;70;Issu de la fiche de vie : 2025 BEAL Spelenium - 001 70m;en service
-2;pmaleysson;45838;01-01-002;0101c0003;20241114;45292;28/12/2024;49306;0;scotch jaune + 12/24 - type b - ces - 002 - 57m;;;57;Fiche issue de la fiche de vie : 2024 BEAL Spelenium - 002 58m;en service
-3;pmaleysson;45838;01-01-003;0101c0003;20241114;45292;28/12/2024;49306;0;scotch jaune + 12/24 - type b - ces - 003 - 44m;;;44;Issu de la fiche de vie : 2024 BEAL Spelenium - 003 45m;en service
-4;pmaleysson;45838;01-01-004;0101c0003;20241114;45292;28/12/2024;49306;0;scotch jaune + 12/24 - type b - ces - 004 - 17m;;;17;"Fiche issue de la fiche de vie ""2025 BEAL Spelenium""";en service
-5;pmaleysson;45723;01-01-005;0101e0005;;43466;19/12/2020;47106;0;scotch jaune + 06/20 - type b - ces - 005 - 33m;;;33;Issu de la fiche de vie : 2019 corde 9mm equirial - 005 35m;en service
-6;pmaleysson;45841;01-01-006;0101e0005;;43466;23/03/2021;47200;0;scotch jaune + 06/20 - type b - ces - 006 - 30m;;;30;Issu de la fiche de vie : 2019 corde 9mm equirial - 006 31m;en service
-7;pmaleysson;45841;01-01-007;0101f0006;;43831;44285;47937;0;scotch jaune + 03/21 - type b - ces - 007 - 18m;;;18;Issu de la fiche de vie : 2021 corde 9mm spelenium - 007 18m;en service
-8;pmaleysson;45841;01-01-008;0101f0006;;43831;44285;47937;0;scotch jaune + 03/21 - type b - ces - 008 - 18m;;;18;Issu de la fiche de vie : 2021 corde 9mm spelenium - 008 20m;en service
-9;pmaleysson;45841;01-01-009;0101e0005;;43466;23/03/2021;47200;0;scotch jaune + 12/19 - type b - ces - 009 - 14m;;;14;Issu de la fiche de vie :2019 corde 9mm equirial - 009 14m;en service
-10;pmaleysson;20/12/2025;01-01-010;0101c0003;20240726;45292;25/12/2024;49303;0;scotch jaune + 12/24 - type b - ces - 010 - 9m;;;9;Issu de la fiche de vie : 2024 BEAL SPELENIUM - 010 9m;en service
-11;pmaleysson;20/12/2025;01-01-011;0101b0002;;43831;23/03/2021;47200;0;scotch jaune + 03/21 - type b - ces - 011 - 19m;;;19;Issu de la fiche de vie : SPELENIUM 2021 - 011 18m;en service
-12;pmaleysson;20/12/2025;01-01-012;0101c0003;20240726;45292;28/12/2024;49306;0;scotch jaune + 12/24 - type b - ces - 012 - 31m;;;31;Issue de la fiche de vie : 2024 BEAL SPELENIUM - 012 31m;en service
-13;pmaleysson;20/12/2025;01-01-013;0101d0004;20240726;45292;28/12/2024;49306;0;scotch jaune + 12/24 - type b - ces - 013 - 28m;;;28;Issu de la fiche de vie : 20024 COUSIN EXPLO - 013 28m;en service
-14;pmaleysson;20/12/2025;01-01-014;0101e0005;;43466;44348;47270;0;scotch jaune + 12/20 - type b - ces - 014 - 40m;;;40;Issu de la fiche de vie : 2019 COURANT EQUIRIAL - 014 40m;en service
-15;pmaleysson;20/12/2025;01-01-015;0101d0004;20240726;45292;28/12/2024;49306;0;scotch jaune + 12/24 - type b - ces - 015 - 60m;;;60;Issu de la fiche de vie : 2024 COUSIN EXPLO - 015 60m;en service
-16;pmaleysson;20/12/2025;01-01-016;0101c0003;20240726;45292;28/12/2024;49306;0;scotch jaune + 12/24 - type b - ces - 016 - 65m;;;65;Issu de la fiche de vie : 2024 BEAL SPELENIUM - 016 - 57m;en service
-17;pmaleysson;20/12/2025;01-01-017;0101f0006;;43831;23/03/2021;47930;0;scotch jaune + 03/21 - type b - ces - 017 - 60m;;;60;Issu de la fiche de vie : 2021 BEAL SPELNIUM - 017 65m;en service
-18;pmaleysson;20/12/2025;01-01-018;0101c0003;20240726;45292;28/12/2024;49306;0;scotch jaune + 12/24 - type b - ces - 018 - 41m;;;41;issu de la fiche de vie : 2024 beal spelenium - 018 84m;en service
-19;pmaleysson;20/12/2025;01-01-019;0101b0002;;43466;44470;47392;0;scotch jaune + 10/21 - type b - ces - 019 - 95m;;;95;Issu de la fiche de vie : 2020 COURANT ULTIMA - 019 104m;en service
-20;pmaleysson;20/12/2025;01-01-020;0101b0002;20240207;44927;23/03/2024;48296;0;scotch jaune + 03/24 - type b - ces - 020 - 20m;;;20;Issu de la fiche de vie 2024 COURANT ULTIMA - 020 100m;en service
-21;pmaleysson;20/12/2025;01-01-021;0101b0002;20240207;44927;23/03/2024;48296;0;scotch jaune + 03/24 - type b - ces - 021 - 30m;;;30;Issu de la fiche de vie 2024 COURANT ULTIMA - 020 100m;en service
-22;pmaleysson;20/12/2025;01-01-022;0101b0002;20240207;44927;23/03/2024;48296;0;scotch jaune + 03/24 - type b - ces - 022 - 16m;;;16;Issu de la fiche de vie 2024 COURANT ULTIMA - 020 100m;en service
-23;pmaleysson;20/12/2025;01-01-023;0101b0002;20240207;44927;23/03/2024;48296;0;scotch jaune + 03/24 - type b - ces - 023 - 20m;;;20;Issu de la fiche de vie 2024 COURANT ULTIMA - 020 100m;en service
-24;pmaleysson;20/12/2025;01-01-024;0101a0001;20240207;44927;23/03/2024;49026;0;scotch jaune + 03/24 - type b - ces - 024 - 55m;;;55;Issu de la fiche de vie : 2024 PETZEL PUSH - 024 61m;en service
-25;pmaleysson;20/12/2025;01-01-025;0101a0001;20240207;44927;23/03/2024;49026;0;scotch jaune + 03/24 - type b - ces - 025 - 18m;;;18;Issu de la fiche de vie : 2024 PETZEL PUSH - 025 19m;en service
-26;pmaleysson;20/12/2025;01-01-026;0101f0006;;43831;23/03/2021;47930;0;scotch jaune + 03/21 - type b - ces - 026 - 70m;;;70;Issu de la fiche de vie : 2021 BEAL SPELENIUM - 026 80m;en service
-27;pmaleysson;20/12/2025;01-01-027;0101f0006;20240207;44927;23/03/2024;49026;0;scotch jaune + 03/24 - type b - ces - 027 - 44m;;;44;Issu de la fiche de vie 2024 COURANT ULTIMA - 027 49m;en service
-28;pmaleysson;20/12/2025;01-01-028;0101a0001;20240207;44927;23/03/2024;49026;0;scotch jaune + 03/24 - type b - ces - 028 - 35m;;;35;Issu de la fiche de vie : 2024 PETZEL PUSH - 028 35m;en service
-29;pmaleysson;20/12/2025;01-01-029;0101b0002;;43466;44470;47392;0;scotch jaune + 10/21 - type b - ces - 029 - 34m;;;34;Issu de la fiche de vie : 2020 COURANT ULTIMA - 029 70m;en service
-30;pmaleysson;20/12/2025;01-01-030;0101b0002;;43466;44470;47392;0;scotch jaune + 10/21 - type b - ces - 030 - 28m;;;28;Issu de la fiche de vie : 2020 COURANT ULTIMA - 029 70m;en service
-31;pmaleysson;20/12/2025;01-01-031;0101a0001;20240207;44927;23/03/2024;49026;0;scotch jaune + 03/24 - type b - ces - 031 - 73m;;;73;Issu de la fiche de vie : 2024 PETZEL PUSH - 031 81m;en service
-114;pmaleysson;30/05/2026;01-01-032;0101c0003;20240726;45292;28/12/2024;49306;0;scotch jaune + 12/24 - type b - ces - 032 - 41m;;;41;Issue de la corde 01-01-018, trace de marqueur au milieu;en service
-32;pmaleysson;45840;01-02-001;0102b0002;20250620;45809;45837;49489;0;scotch jaune + 06/25 - type l - ces - 001 - 49m;;;49;;en service
-33;pmaleysson;45840;01-02-002;0102a0001;20250620;45536;45837;49489;0;scotch jaune + 06/25 - type l - ces - 002 - 29m;;;29;;en service
-34;pmaleysson;45695;01-02-003;0102a0001;20250620;45536;29/06/2025;49489;0;scotch jaune + 06/25 - type l - ces - 003 - 65m;;;65;;en service
-35;pmaleysson;45840;01-02-004;0102a0001;20250620;45536;45837;49489;0;scotch jaune + 06/25 - type l - ces - 004 - 45m;;;45;;en service
-36;pmaleysson;20/12/2025;02-01-001;0201a0001;;41275;41548;;1;scotch jaune + gravé ces 001;;;;Issu de la fiche de vie : BLOQUEUR - 001 BASIC ANCIEN;en service
-37;pmaleysson;28/12/2024;02-01-002;0201b0002;20241127;45292;28/12/2024;;1;scotch jaune + gravé ces 002;;;;;en service
-38;pmaleysson;20/12/2025;02-01-003;0201b0002;20220201;44197;22/02/2022;;0;scotch jaune + gravé ces 003;;;;Issu de la fiche de vie : BLOQUEURS - 003 CROLL L;en service
-39;pmaleysson;20/12/2025;02-01-004;0201b0002;20240207;44927;23/03/2024;;0;scotch jaune + gravé ces 004;;;;Issu de la fiche de vie : BLOQUEURS - 003 CROLL L;en service
-40;pmaleysson;20/12/2025;02-01-005;0201a0001;20251203;45658;20/12/2025;;1;scotch jaune + gravé ces 005;;;;;en service
-41;pmaleysson;20/12/2025;02-01-006;0201b0002;20251203;45658;20/12/2025;;1;scotch jaune + gravé ces 006;;;;;en service
-42;pmaleysson;28/12/2024;02-01-007;0201a0001;20241127;45292;28/12/2024;;1;scotch jaune + gravé ces 007;;;;;en service
-115;pmaleysson;29/06/2026;02-01-008;0201b0002;20260702;46023;29/06/2026;;0;grave ces 008 + scotch jaune;;26c0723947950;;;en service
-116;pmaleysson;29/06/2026;02-01-009;0201b0002;20260702;46082;29/06/2026;;0;grave ces 009 + scotch jaune;;26a0707197493;;;en service
-117;pmaleysson;29/06/2026;02-01-010;0201b0002;20260702;46082;29/06/2026;;0;grave ces 010 + scotch jaune;;26c0723947941;;;en service
-118;pmaleysson;29/06/2026;02-01-011;0201b0002;20260702;46082;29/06/2026;;0;grave ces 011 + scotch jaune;;26c0723947946;;;en service
-119;pmaleysson;29/06/2026;02-01-012;0201b0002;20260702;46082;29/06/2026;;0;grave ces 012 + scotch jaune;;26c0723947945;;;en service
-120;pmaleysson;29/06/2026;02-01-013;0201a0001;20260702;46174;29/06/2026;;0;grave ces 013 + scotch jaune;;26f0741995576;;;en service
-122;pmaleysson;46088;02-01-014;0201a0001;20260702;46023;46088;;0;grave ces 014 + scotch jaune;;26f0741995852;;;en service
-43;pmaleysson;20/12/2025;02-02-001;0202a0001;;Diverses;Diverse;;1;scotch jaune + gravé ces 001;;;;Issu de la fiche de vie : DESCENDEURS - 001 DESCENDEUR SIMPLE 2013;en service
-121;pmaleysson;29/06/2026;02-02-002;0202a0001;20260702;46054;29/06/2026;;0;grave ces 002 + scotch jaune;;26b0714066090;;;en service
-44;pmaleysson;45654;02-02-003;0202a0001;20241127;45292;28/12/2024;;1;scotch jaune + gravé ces 003;;;;4 en service, 1 en réserve (4 achaté le 27/11/2024 et 1 le 14/11/2024 voir facture 20241114);en service
-45;pmaleysson;19/12/2025;02-03-001;0203b0002;20231219;44927;20/12/2023;48933;1;serflex jaune + ces 001;;;;Issu de la fiche de vie : HARNAIS - 001 OUISTITI;en service
-46;pmaleysson;20/12/2025;02-03-003;0203c0003;;44075;43831;47484;0;serflex jaune + ces 003;;;;Issu de la fiche de vie : CUISSARD AVENTURE VERTICALE;en service
-47;pmaleysson;20/12/2025;02-03-004;0203c0003;;44075;43831;47484;0;serflex jaune + ces 004;;062367;;Issu de la fiche de vie : CUISSARD AVENTURE VERTICALE;en service
-48;pmaleysson;20/12/2025;02-03-005;0203c0003;;42370;42370;46023;0;serflex jaune + ces 005;;025142;;Issu de la fiche de vie : CUISSARD AVENTURE VERTICALE 2018;en service
-49;pmaleysson;28/12/2024;02-03-006;0203a0001;20241127;45292;28/12/2024;49306;1;serflex jaune + ces 006;;;;RAS;en service
-50;pmaleysson;20/12/2025;02-03-007;0203c0003;;43525;43466;47119;0;serflex jaune + ces 007;;044488;;Issu de la fiche de vie : CUISSARD AVENTURE VERTICALE 2019;en service
-51;pmaleysson;20/12/2025;02-03-008;0203c0003;;42370;42370;46023;0;serflex jaune + ces 008;;025144;;Issu de la fiche de vie : CUISSARD AVENTURE VERTICALE 2018;en service
-52;pmaleysson;20/12/2025;02-03-009;0203c0003;;44075;43831;47484;0;serflex jaune + ces 009;;055026;;Issu de la fiche de vie : CUISSARD AVENTURE VERTICALE 2020;en service
-53;pmaleysson;20/12/2025;02-03-010;0203c0003;;44470;44197;47849;0;serflex jaune + ces 010;;062353;;Issu de la fiche de vie : CUISSARD AVENTURE VERTICALE 2022;en service
-54;pmaleysson;20/12/2025;02-03-011;0203c0003;;44075;43831;47484;0;serflex jaune + ces 011;;057978;;Issu de la fiche de vie : CUISSARD AVENTURE VERTICALE 2020;en service
-55;pmaleysson;20/12/2025;02-03-012;0203c0003;;44075;43831;47484;0;serflex jaune + ces 012;;058009;;Issu de la fiche de vie : CUISSARD AVENTURE VERTICALE 2020;en service
-56;pmaleysson;19/12/2025;02-04-001;0204a0001;20240207;44927;23/03/2024;49026;0;serflex jaune + grave ces 001;;;;issu de la fiche de vie : casques - 001 boreo petzl;en service
-57;pmaleysson;19/12/2025;02-04-002;0204a0001;20231219;44927;19/12/2023;48932;1;serflex jaune + marqué ces 2023 - 1 et 2 -;;;;Issu de la fiche de vie : CASQUES - 002 BOREO PETZL;en service
-58;pmaleysson;19/12/2025;02-04-003;0204d0004;20231219;44927;19/12/2023;48932;1;serflex jaune + marqué ces - 3 et 4 -;;;;Issu de la fiche de vie : CASQUES 003 PICCHU PETZL;en service
-59;pmaleysson;20/12/2025;02-04-004;0204b0002;20220201;44197;44562;48214;0;;;21i0015710847;;Issu de la fiche de vie : Casque Panga Petzl;en service
-60;pmaleysson;20/12/2025;02-04-005;0204b0002;20220201;44197;44562;48214;0;;;21i0015710838;;Issu de la fiche de vie : Casque Panga Petzl;en service
-61;pmaleysson;20/12/2025;02-04-006;0204b0002;20220201;44197;44562;48214;0;;;21i0015710850;;Issu de la fiche de vie : Casque Panga Petzl 2022;en service
-62;pmaleysson;20/12/2025;02-04-007;0204c0003;;46388;42736;46388;0;;;ap028520117;;Issu de la fiche de vie : casque beal 2017;en service
-63;pmaleysson;45654;02-04-008;0204a0001;20241127;45292;28/12/2024;49306;1;serflex jaune + ces 008 gravé;;;;Casques bleus;en service
-64;pmaleysson;20/12/2025;02-04-009;0204c0003;;46388;42736;46388;0;;;ap066420117;;Issu de la fiche de vie : CASQUE BEAL 2017;en service
-65;pmaleysson;20/12/2025;02-04-010;0204a0001;20251203;45658;20/12/2025;49663;0;serflex jaune + gravé ces 010;;25f0027871445;;;en service
-66;pmaleysson;20/12/2025;02-04-011;0204a0001;20251203;45658;20/12/2025;49663;0;serflex jaune + gravé ces 011;;25f0027871445;;;en service
-67;pmaleysson;20/12/2025;02-04-012;0204b0002;20220201;44197;44562;48214;0;;;21i0015710868;;Issu de la fiche de vie : Casque Panga Petzl;en service
-68;pmaleysson;28/12/2024;02-05-001;0205a0001;20241128;45292;28/12/2024;49306;0;;;;;;en service
-69;pmaleysson;28/12/2024;02-06-001;0206a0001;20250506;44927;45996;;1;gravé ces 001;;;;;en service
-70;pmaleysson;28/12/2024;02-06-002;0206a0001;20241127;44562;28/12/2024;;1;gravé ces 002;;;;;en service
-71;pmaleysson;28/12/2024;03-01-001;0301a0001;20230209;44562;28/12/2024;49306;1;scotch jaune marqué 001;;;;15 sur AS;en service
-72;pmaleysson;20/12/2025;03-01-002;0301a0001;;;44927;48580;1;scotch jaune marqué 002;;;;Issu de la fiche de vie : CORDELETTE DYNEEMA - DYNEEMA (2022) dyneema mises en cicru par Léonie;en service
-73;pmaleysson;20/12/2025;03-01-003;0301a0001;20230209;44562;23/03/2024;49026;1;scotch jaune marqué 003;;;;"10 sur AS
+1;pmaleysson;45838;01-01-001;0101c0003;20241114;45292;28/12/2024;#NOM?;0;scotch jaune + 12/24 - type b - ces - 001 - 70m;;;70;Issu de la fiche de vie : 2025 BEAL Spelenium - 001 70m;en service
+2;pmaleysson;45838;01-01-002;0101c0003;20241114;45292;28/12/2024;#NOM?;0;scotch jaune + 12/24 - type b - ces - 002 - 29m;;;29;Fiche issue de la fiche de vie : 2024 BEAL Spelenium - 002 29m;en service
+3;pmaleysson;45838;01-01-003;0101c0003;20241114;45292;28/12/2024;#NOM?;0;scotch jaune + 12/24 - type b - ces - 003 - 44m;;;44;Issu de la fiche de vie : 2024 BEAL Spelenium - 003 45m;en service
+4;pmaleysson;45838;01-01-004;0101c0003;20241114;45292;28/12/2024;#NOM?;0;scotch jaune + 12/24 - type b - ces - 004 - 17m;;;17;"Fiche issue de la fiche de vie ""2025 BEAL Spelenium""";en service
+5;pmaleysson;45723;01-01-005;0101e0005;;43466;19/12/2020;#NOM?;0;scotch jaune + 06/20 - type b - ces - 005 - 33m;;;33;Issu de la fiche de vie : 2019 corde 9mm equirial - 005 35m;en service
+6;pmaleysson;45841;01-01-006;0101e0005;;43466;23/03/2021;#NOM?;0;scotch jaune + 06/20 - type b - ces - 006 - 30m;;;30;Issu de la fiche de vie : 2019 corde 9mm equirial - 006 31m;en service
+7;pmaleysson;45841;01-01-007;0101f0006;;43831;44285;#NOM?;0;scotch jaune + 03/21 - type b - ces - 007 - 18m;;;18;Issu de la fiche de vie : 2021 corde 9mm spelenium - 007 18m;en service
+8;pmaleysson;45841;01-01-008;0101f0006;;43831;44285;#NOM?;0;scotch jaune + 03/21 - type b - ces - 008 - 18m;;;18;Issu de la fiche de vie : 2021 corde 9mm spelenium - 008 20m;en service
+9;pmaleysson;45841;01-01-009;0101e0005;;43466;23/03/2021;#NOM?;0;scotch jaune + 12/19 - type b - ces - 009 - 14m;;;14;Issu de la fiche de vie :2019 corde 9mm equirial - 009 14m;en service
+10;pmaleysson;20/12/2025;01-01-010;0101c0003;20240726;45292;25/12/2024;#NOM?;0;scotch jaune + 12/24 - type b - ces - 010 - 9m;;;9;Issu de la fiche de vie : 2024 BEAL SPELENIUM - 010 9m;en service
+11;pmaleysson;20/12/2025;01-01-011;0101b0002;;43831;23/03/2021;#NOM?;0;scotch jaune + 03/21 - type b - ces - 011 - 19m;;;19;Issu de la fiche de vie : SPELENIUM 2021 - 011 18m;archive
+12;pmaleysson;20/12/2025;01-01-012;0101c0003;20240726;45292;28/12/2024;#NOM?;0;scotch jaune + 12/24 - type b - ces - 012 - 31m;;;31;Issue de la fiche de vie : 2024 BEAL SPELENIUM - 012 31m;en service
+13;pmaleysson;20/12/2025;01-01-013;0101d0004;20240726;45292;28/12/2024;#NOM?;0;scotch jaune + 12/24 - type b - ces - 013 - 28m;;;28;Issu de la fiche de vie : 20024 COUSIN EXPLO - 013 28m;en service
+14;pmaleysson;20/12/2025;01-01-014;0101e0005;;43466;44348;#NOM?;0;scotch jaune + 12/20 - type b - ces - 014 - 40m;;;40;Issu de la fiche de vie : 2019 COURANT EQUIRIAL - 014 40m;en service
+15;pmaleysson;20/12/2025;01-01-015;0101d0004;20240726;45292;28/12/2024;#NOM?;0;scotch jaune + 12/24 - type b - ces - 015 - 60m;;;60;Issu de la fiche de vie : 2024 COUSIN EXPLO - 015 60m;en service
+16;pmaleysson;20/12/2025;01-01-016;0101c0003;20240726;45292;28/12/2024;#NOM?;0;scotch jaune + 12/24 - type b - ces - 016 - 65m;;;65;Issu de la fiche de vie : 2024 BEAL SPELENIUM - 016 - 57m;en service
+17;pmaleysson;20/12/2025;01-01-017;0101f0006;;43831;23/03/2021;#NOM?;0;scotch jaune + 03/21 - type b - ces - 017 - 60m;;;60;Issu de la fiche de vie : 2021 BEAL SPELNIUM - 017 65m;en service
+18;pmaleysson;20/12/2025;01-01-018;0101c0003;20240726;45292;28/12/2024;#NOM?;0;scotch jaune + 12/24 - type b - ces - 018 - 41m;;;41;issu de la fiche de vie : 2024 beal spelenium - 018 84m;en service
+19;pmaleysson;20/12/2025;01-01-019;0101b0002;;43466;44470;#NOM?;0;scotch jaune + 10/21 - type b - ces - 019 - 95m;;;95;Issu de la fiche de vie : 2020 COURANT ULTIMA - 019 104m;en service
+20;pmaleysson;20/12/2025;01-01-020;0101b0002;20240207;44927;23/03/2024;#NOM?;0;scotch jaune + 03/24 - type b - ces - 020 - 20m;;;20;Issu de la fiche de vie 2024 COURANT ULTIMA - 020 100m;en service
+21;pmaleysson;20/12/2025;01-01-021;0101b0002;20240207;44927;23/03/2024;#NOM?;0;scotch jaune + 03/24 - type b - ces - 021 - 30m;;;30;Issu de la fiche de vie 2024 COURANT ULTIMA - 020 100m;en service
+22;pmaleysson;20/12/2025;01-01-022;0101b0002;20240207;44927;23/03/2024;#NOM?;0;scotch jaune + 03/24 - type b - ces - 022 - 16m;;;16;Issu de la fiche de vie 2024 COURANT ULTIMA - 020 100m;en service
+23;pmaleysson;20/12/2025;01-01-023;0101b0002;20240207;44927;23/03/2024;#NOM?;0;scotch jaune + 03/24 - type b - ces - 023 - 20m;;;20;Issu de la fiche de vie 2024 COURANT ULTIMA - 020 100m;en service
+24;pmaleysson;20/12/2025;01-01-024;0101a0001;20240207;44927;23/03/2024;#NOM?;0;scotch jaune + 03/24 - type b - ces - 024 - 55m;;;55;Issu de la fiche de vie : 2024 PETZEL PUSH - 024 61m;en service
+25;pmaleysson;20/12/2025;01-01-025;0101a0001;20240207;44927;23/03/2024;#NOM?;0;scotch jaune + 03/24 - type b - ces - 025 - 18m;;;18;Issu de la fiche de vie : 2024 PETZEL PUSH - 025 19m;en service
+26;pmaleysson;20/12/2025;01-01-026;0101f0006;;43831;23/03/2021;#NOM?;0;scotch jaune + 03/21 - type b - ces - 026 - 70m;;;70;Issu de la fiche de vie : 2021 BEAL SPELENIUM - 026 80m;en service
+27;pmaleysson;20/12/2025;01-01-027;0101f0006;20240207;44927;23/03/2024;#NOM?;0;scotch jaune + 03/24 - type b - ces - 027 - 44m;;;44;Issu de la fiche de vie 2024 COURANT ULTIMA - 027 49m;en service
+28;pmaleysson;20/12/2025;01-01-028;0101a0001;20240207;44927;23/03/2024;#NOM?;0;scotch jaune + 03/24 - type b - ces - 028 - 35m;;;35;Issu de la fiche de vie : 2024 PETZEL PUSH - 028 35m;en service
+29;pmaleysson;20/12/2025;01-01-029;0101b0002;;43466;44470;#NOM?;0;scotch jaune + 10/21 - type b - ces - 029 - 34m;;;34;Issu de la fiche de vie : 2020 COURANT ULTIMA - 029 70m;en service
+30;pmaleysson;20/12/2025;01-01-030;0101b0002;;43466;44470;#NOM?;0;scotch jaune + 10/21 - type b - ces - 030 - 28m;;;28;Issu de la fiche de vie : 2020 COURANT ULTIMA - 029 70m;en service
+31;pmaleysson;20/12/2025;01-01-031;0101a0001;20240207;44927;23/03/2024;#NOM?;0;scotch jaune + 03/24 - type b - ces - 031 - 73m;;;73;Issu de la fiche de vie : 2024 PETZEL PUSH - 031 81m;en service
+32;pmaleysson;45840;01-02-001;0102b0002;20250620;45809;45837;#NOM?;0;scotch jaune + 06/25 - type l - ces - 001 - 49m;;;49;;en service
+33;pmaleysson;45840;01-02-002;0102a0001;20250620;45536;45837;#NOM?;0;scotch jaune + 06/25 - type l - ces - 002 - 29m;;;29;;en service
+34;pmaleysson;45695;01-02-003;0102a0001;20250620;45536;29/06/2025;#NOM?;0;scotch jaune + 06/25 - type l - ces - 003 - 65m;;;65;;en service
+35;pmaleysson;45840;01-02-004;0102a0001;20250620;45536;45837;#NOM?;0;scotch jaune + 06/25 - type l - ces - 004 - 45m;;;45;;en service
+36;pmaleysson;20/12/2025;02-01-001;0201a0001;;41275;41548;#NOM?;1;scotch jaune + gravé ces 001;;;;Issu de la fiche de vie : BLOQUEUR - 001 BASIC ANCIEN;en service
+37;pmaleysson;28/12/2024;02-01-002;0201b0002;20241127;45292;28/12/2024;#NOM?;1;scotch jaune + gravé ces 002;;;;;en service
+38;pmaleysson;20/12/2025;02-01-003;0201b0002;20220201;44197;22/02/2022;#NOM?;0;scotch jaune + gravé ces 003;;;;Issu de la fiche de vie : BLOQUEURS - 003 CROLL L;en service
+39;pmaleysson;20/12/2025;02-01-004;0201b0002;20240207;44927;23/03/2024;#NOM?;0;scotch jaune + gravé ces 004;;;;Issu de la fiche de vie : BLOQUEURS - 003 CROLL L;en service
+40;pmaleysson;20/12/2025;02-01-005;0201a0001;20251203;45658;20/12/2025;#NOM?;1;scotch jaune + gravé ces 005;;;;;en service
+41;pmaleysson;20/12/2025;02-01-006;0201b0002;20251203;45658;20/12/2025;#NOM?;1;scotch jaune + gravé ces 006;;;;;en service
+42;pmaleysson;28/12/2024;02-01-007;0201a0001;20241127;45292;28/12/2024;#NOM?;1;scotch jaune + gravé ces 007;;;;;en service
+43;pmaleysson;20/12/2025;02-02-001;0202a0001;;Diverses;Diverse;#NOM?;1;scotch jaune + gravé ces 001;;;;Issu de la fiche de vie : DESCENDEURS - 001 DESCENDEUR SIMPLE 2013;en service
+44;pmaleysson;45654;02-02-003;0202a0001;20241127;45292;28/12/2024;#NOM?;1;scotch jaune + gravé ces 003;;;;4 en service, 1 en réserve (4 achaté le 27/11/2024 et 1 le 14/11/2024 voir facture 20241114);en service
+45;pmaleysson;19/12/2025;02-03-001;0203b0002;20231219;44927;20/12/2023;#NOM?;1;serflex jaune + ces 001;;;;Issu de la fiche de vie : HARNAIS - 001 OUISTITI;en service
+46;pmaleysson;20/12/2025;02-03-003;0203c0003;;44075;43831;#NOM?;0;serflex jaune + ces 003;;;;Issu de la fiche de vie : CUISSARD AVENTURE VERTICALE;en service
+47;pmaleysson;20/12/2025;02-03-004;0203c0003;;44075;43831;#NOM?;0;serflex jaune + ces 004;;062367;;Issu de la fiche de vie : CUISSARD AVENTURE VERTICALE;en service
+48;pmaleysson;20/12/2025;02-03-005;0203c0003;;42370;42370;#NOM?;0;serflex jaune + ces 005;;025142;;Issu de la fiche de vie : CUISSARD AVENTURE VERTICALE 2018;archive
+49;pmaleysson;28/12/2024;02-03-006;0203a0001;20241127;45292;28/12/2024;#NOM?;1;serflex jaune + ces 006;;;;RAS;en service
+50;pmaleysson;20/12/2025;02-03-007;0203c0003;;43525;43466;#NOM?;0;serflex jaune + ces 007;;044488;;Issu de la fiche de vie : CUISSARD AVENTURE VERTICALE 2019;en service
+51;pmaleysson;20/12/2025;02-03-008;0203c0003;;42370;42370;#NOM?;0;serflex jaune + ces 008;;025144;;Issu de la fiche de vie : CUISSARD AVENTURE VERTICALE 2018;archive
+52;pmaleysson;20/12/2025;02-03-009;0203c0003;;44075;43831;#NOM?;0;serflex jaune + ces 009;;055026;;Issu de la fiche de vie : CUISSARD AVENTURE VERTICALE 2020;en service
+53;pmaleysson;20/12/2025;02-03-010;0203c0003;;44470;44197;#NOM?;0;serflex jaune + ces 010;;062353;;Issu de la fiche de vie : CUISSARD AVENTURE VERTICALE 2022;en service
+54;pmaleysson;20/12/2025;02-03-011;0203c0003;;44075;43831;#NOM?;0;serflex jaune + ces 011;;057978;;Issu de la fiche de vie : CUISSARD AVENTURE VERTICALE 2020;en service
+55;pmaleysson;20/12/2025;02-03-012;0203c0003;;44075;43831;#NOM?;0;serflex jaune + ces 012;;058009;;Issu de la fiche de vie : CUISSARD AVENTURE VERTICALE 2020;en service
+56;pmaleysson;19/12/2025;02-04-001;0204a0001;20240207;44927;23/03/2024;#NOM?;0;serflex jaune + grave ces 001;;;;issu de la fiche de vie : casques - 001 boreo petzl;en service
+57;pmaleysson;19/12/2025;02-04-002;0204a0001;20231219;44927;19/12/2023;#NOM?;1;serflex jaune + gravé ces 002;;;;Issu de la fiche de vie : CASQUES - 002 BOREO PETZL;en service
+58;pmaleysson;19/12/2025;02-04-003;0204d0004;20231219;44927;19/12/2023;#NOM?;1;serflex jaune + gravé ces 003;;;;Issu de la fiche de vie : CASQUES - 003 PICCHU PETZL;en service
+59;pmaleysson;20/12/2025;02-04-004;0204b0002;20220201;44197;44562;#NOM?;0;serflex jaune + gravé ces 004;;21i0015710847;;Issu de la fiche de vie : Casque Panga Petzl;en service
+60;pmaleysson;20/12/2025;02-04-005;0204b0002;20220201;44197;44562;#NOM?;0;serflex jaune + gravé ces 005;;21i0015710838;;Issu de la fiche de vie : Casque Panga Petzl;en service
+61;pmaleysson;20/12/2025;02-04-006;0204b0002;20220201;44197;44562;#NOM?;0;serflex jaune + gravé ces 006;;21i0015710850;;Issu de la fiche de vie : Casque Panga Petzl 2022;en service
+62;pmaleysson;20/12/2025;02-04-007;0204c0003;;46388;42736;#NOM?;0;;;ap028520117;;Issu de la fiche de vie : casque beal 2017;archive
+63;pmaleysson;45654;02-04-008;0204a0001;20241127;45292;28/12/2024;#NOM?;1;serflex jaune + gravé ces 008;;;;Casques bleus;en service
+64;pmaleysson;20/12/2025;02-04-009;0204c0003;;46388;42736;#NOM?;0;;;ap066420117;;Issu de la fiche de vie : CASQUE BEAL 2017;archive
+65;pmaleysson;20/12/2025;02-04-010;0204a0001;20251203;45658;20/12/2025;#NOM?;0;serflex jaune + gravé ces 010;;25f0028311845;;;en service
+66;pmaleysson;20/12/2025;02-04-011;0204a0001;20251203;45658;20/12/2025;#NOM?;0;serflex jaune + gravé ces 011;;25f0027871445;;;en service
+67;pmaleysson;20/12/2025;02-04-012;0204b0002;20220201;44197;44562;#NOM?;0;serflex jaune + gravé ces 012;;21i0015710868;;Issu de la fiche de vie : Casque Panga Petzl;en service
+68;pmaleysson;28/12/2024;02-05-001;0205a0001;20241128;45292;28/12/2024;#NOM?;0;;;;;;en service
+69;pmaleysson;28/12/2024;02-06-001;0206a0001;20250506;44927;45996;#NOM?;1;gravé ces 001;;;;;en service
+70;pmaleysson;28/12/2024;02-06-002;0206a0001;20241127;44562;28/12/2024;#NOM?;1;gravé ces 002;;;;;en service
+71;pmaleysson;28/12/2024;03-01-001;0301a0001;20230209;44562;28/12/2024;#NOM?;1;scotch jaune marqué 001;;;;15 sur AS;en service
+72;pmaleysson;20/12/2025;03-01-002;0301a0001;;;44927;#NOM?;1;scotch jaune marqué 002;;;;Issu de la fiche de vie : CORDELETTE DYNEEMA - DYNEEMA (2022) dyneema mises en cicru par Léonie;en service
+73;pmaleysson;20/12/2025;03-01-003;0301a0001;20230209;44562;23/03/2024;#NOM?;1;scotch jaune marqué 003;;;;"10 sur AS
 Issu de la fiche de vie : CORDELETTE DYNEEMA - 003 DYNEEMA (2023) mise en circu le 23/03/2024 par Luna";en service
-74;pmaleysson;20/12/2025;03-01-004;0301a0001;20240726;45292;45292;48945;1;scotch jaune marqué 004;;;;"13 AS et 12 dyneemas
+74;pmaleysson;20/12/2025;03-01-004;0301a0001;20240726;45292;45292;#NOM?;1;scotch jaune marqué 004;;;;"13 AS et 12 dyneemas
 Issu de la fiche de vie : Issue du classeur 'Cordelette dyneema' fiche '005 dyneema'";en service
-75;pmaleysson;20/12/2025;03-01-005;0301a0001;20230209;45292;44986;48639;1;scotch jaune marqué 005;;;;"5 dyneemas
+75;pmaleysson;20/12/2025;03-01-005;0301a0001;20230209;45292;44986;#NOM?;1;scotch jaune marqué 005;;;;"5 dyneemas
 Issu de la fiche de vie : CORDELETTE DYNEEMA - 001 DYNEEMA (2024)";en service
-76;pmaleysson;20/12/2025;03-01-006;0301a0001;;44562;44593;48245;1;scotch jaune marqué 006;;;;Issu de la fiche de vie : CORDELETTE DYNEEMA - DYNEEMA (2022);en service
-77;pmaleysson;20/12/2025;03-01-007;0301a0001;20250620;45658;20/12/2025;49663;1;scotch jaune marqué 007;;;50;20 dynnemas;en service
-78;pmaleysson;20/12/2025;03-01-008;0301a0001;20230209;44562;44958;48611;1;scotch jaune marqué 008;;;50;"6 AS et 2 dyneemas
+76;pmaleysson;20/12/2025;03-01-006;0301a0001;;44562;44593;#NOM?;1;scotch jaune marqué 006;;;;Issu de la fiche de vie : CORDELETTE DYNEEMA - DYNEEMA (2022);en service
+77;pmaleysson;20/12/2025;03-01-007;0301a0001;20250620;45658;20/12/2025;#NOM?;1;scotch jaune marqué 007;;;50;20 dynnemas;en service
+78;pmaleysson;20/12/2025;03-01-008;0301a0001;20230209;44562;44958;#NOM?;1;scotch jaune marqué 008;;;50;"6 AS et 2 dyneemas
 Issu de la fiche de vie : CORDELETE DYNEEMA - 003 DYNEEMA (2023) mise en circu 20/23 par Léonie";en service
-79;pmaleysson;20/12/2025;03-01-009;0301a0001;;43831;44593;48245;1;scotch jaune marqué 009;;;;"4 dynnemas
+79;pmaleysson;20/12/2025;03-01-009;0301a0001;;43831;44593;#NOM?;1;scotch jaune marqué 009;;;;"4 dynnemas
 Issu de la fiche de vie : CORDELETTE DYNEEMA - 009 DYNEEMA (2020)";en service
-80;pmaleysson;20/12/2025;03-02-001;0302a0001;20240726;44927;28/12/2024;49306;1;scotch jaune marqué 001;;;;Issu de la fiche de vie : SANGLE - 001 SANGLE 004;en service
-81;pmaleysson;19/12/2025;03-03-001;0303a0001;;;Diverse;;1;scotch jaune + gravé ces;;;;Issu de la fiche de vie : AMARRAGES - PETZL COUD 15KN;en service
-82;pmaleysson;20/12/2025;03-04-001;0304a0001;;;Diverse;;1;scotch jaune + ces gravé;;;;Issu de la fiche de vie : AMARRAGES - PETZL VRILL 15KN;en service
-83;pmaleysson;20/12/2025;03-05-001;0305a0001;;;Diverse;;1;;;;;Issu de la fiche de vie : AMARRAGES - AS;en service
-84;pmaleysson;20/12/2025;03-06-001;0306a0001;;39083;;;1;;;;;Issu de la fiche de vie : AMARAGES - 001 CLOWN;en service
-85;pmaleysson;45695;04-01-001;0401a0001;20250620;;29/06/2025;;1;scotch jaune + gravé ces 001;;;;;en service
-86;pmaleysson;19/12/2025;04-01-002;0401b0002;20241127;45474;28/12/2024;;1;scotch jaune + gravé ces 002;0d 03;;;"4 sur longe et 2 sur pédales
+80;pmaleysson;20/12/2025;03-02-001;0302a0001;20240726;44927;28/12/2024;#NOM?;1;scotch jaune marqué 001;;;;Issu de la fiche de vie : SANGLE - 001 SANGLE 004;en service
+81;pmaleysson;19/12/2025;03-03-001;0303a0001;;;Diverse;#NOM?;1;scotch jaune + gravé ces;;;;Issu de la fiche de vie : AMARRAGES - PETZL COUD 15KN;en service
+82;pmaleysson;20/12/2025;03-04-001;0304a0001;;;Diverse;#NOM?;1;scotch jaune + ces gravé;;;;Issu de la fiche de vie : AMARRAGES - PETZL VRILL 15KN;en service
+83;pmaleysson;20/12/2025;03-05-001;0305a0001;;;Diverse;#NOM?;1;;;;;Issu de la fiche de vie : AMARRAGES - AS;en service
+84;pmaleysson;20/12/2025;03-06-001;0306a0001;;39083;;#NOM?;1;;;;;Issu de la fiche de vie : AMARAGES - 001 CLOWN;en service
+85;pmaleysson;45695;04-01-001;0401a0001;20250620;;29/06/2025;#NOM?;1;scotch jaune + gravé ces 001;;;;;en service
+86;pmaleysson;19/12/2025;04-01-002;0401b0002;20241127;45474;28/12/2024;#NOM?;1;scotch jaune + gravé ces 002;0d 03;;;"4 sur longe et 2 sur pédales
 Issue de la fiche de vie : MOUSQUETONS DROITS - 002 - LIME CT 2024";en service
-87;pmaleysson;19/12/2025;04-01-003;0401e0005;;44562;21/12/2023;;1;scotch jaune + grave ces 003;09 22;;;"Sur longes Ouistitis
+87;pmaleysson;19/12/2025;04-01-003;0401e0005;;44562;21/12/2023;#NOM?;1;scotch jaune + grave ces 003;09 22;;;"Sur longes Ouistitis
 Issu de la fiche de vie : MOUSQUETONS DROITS - 003 ORBIT CAMP";en service
-88;pmaleysson;19/12/2025;04-01-004;0401c0003;;43831;44501;;1;scotch jaune + gravé ces 004;;;;"Sur longes
+88;pmaleysson;19/12/2025;04-01-004;0401c0003;;43831;44501;#NOM?;1;scotch jaune + gravé ces 004;;;;"Sur longes
 Issu de la fiche de vie : MOUSQUETONS DROITS - 004 SPIRIT PETZL";en service
-89;pmaleysson;19/12/2025;04-01-005;0401b0002;;41275;41699;;1;scotch jaune + gravé ces 005;01 13;;;"Sur pédale
+89;pmaleysson;19/12/2025;04-01-005;0401b0002;;41275;41699;#NOM?;1;scotch jaune + gravé ces 005;01 13;;;"Sur pédale
 Issue de la fiche de vie : MOUSQUETONS DROITS - 005 LIME CT";en service
-90;pmaleysson;19/12/2025;04-01-006;0401b0002;;42005;43104;;1;scotch jaune + gravé ces 006;05 15;;;"Sur pédale
+90;pmaleysson;19/12/2025;04-01-006;0401b0002;;42005;43104;#NOM?;1;scotch jaune + gravé ces 006;05 15;;;"Sur pédale
 Issu de la fiche de vie : MOUSQUETONS DROITS - 006 - LIME CT";en service
-91;pmaleysson;19/12/2025;04-01-007;0401d0004;;40179;40969;;1;scotch jaune + gravé ces 007;02 10;;;"Sur pédales
+91;pmaleysson;19/12/2025;04-01-007;0401d0004;;40179;40969;#NOM?;1;scotch jaune + gravé ces 007;02 10;;;"Sur pédales
 Issu de la fiche de vie : MOUSQUETONS DROITS - 007 AERIAL CT";en service
-92;pmaleysson;19/12/2025;04-01-008;0401b0002;;42005;42552;;1;scotch jaune + gravé ces 008;04 15;;;"Sur pédale
+92;pmaleysson;19/12/2025;04-01-008;0401b0002;;42005;42552;#NOM?;1;scotch jaune + gravé ces 008;04 15;;;"Sur pédale
 Issu de la fiche de vie : MOUSQUETONS DROITS - 008 LIME CT";en service
-93;pmaleysson;20/12/2025;04-02-001;0402a0001;;44562;17/04/2023;;1;scotch jaune + gravé ces 001;06  22;;;Issu de la fiche de vie : MOUSQUETONS A VIROLLE - 001 2023 CT LIME VIS I;en service
-94;pmaleysson;20/12/2025;04-02-002;0402a0001;;44927;21/12/2023;;0;scotch jaune + gravé ces 002;07 22;;;Issu de la fiche de vie : MOUSQUETONS A VIROLLE - 002 2023 CT LIME VIS II;en service
-95;pmaleysson;20/12/2025;04-02-003;0402a0001;;45292;23/03/2024;;0;scotch jaune + gravé ces 003;;;;Issu de la fiche de vie : MOUSQUETONS A VIROLLE - 002 2023 CT LIME VIS II;en service
-97;pmaleysson;20/12/2025;04-02-004;0402a0001;;42370;21/12/2023;;1;scotch jaune + gravé ces 004;05 23;;;Issu de la fiche de vie : MOUSQUETONS A VIROLLE - 004 - CAMP ORBIT;en service
-96;pmaleysson;20/12/2025;04-02-005;0402b0002;20231219;44927;18/04/2016;;1;scotch jaune + gravé ces 005;;;;Issu de la fiche de vie : MOUSQUETONS A VIROLLE - 005 2023 CT LIME VIS III;en service
-98;pmaleysson;20/12/2025;04-02-006;0402a0001;20241114;45292;28/12/2024;;1;scotch jaune + gravé ces 006;0d 01;;;Issu de la fiche de vie : MOUSQUETONS A VIROLLE - 006 - 2023 CT LIME VIS III;en service
-99;pmaleysson;20/12/2025;04-02-007;0402a0001;20240726;45292;45330;;1;scotch jaune + gravé ces 007;0c 10;;;Issu de la fiche de vie : MOUSQUETONS A VIROLLE - 007 2024 CT LIME;en service
-100;pmaleysson;20/12/2025;04-02-008;0402b0002;;46023;43010;;1;scotch jaune + gravé ces 008;;;;Issu de la fiche de vie : MOUSQUETONS A VIROLLE - 008 2017 CAMP ORBIT;en service
-101;pmaleysson;20/12/2025;04-02-009;0402b0002;;41640;42005;;0;scotch jaune + gravé ces 009;23 15;;;Issu de la fiche de vie : MOUSQUETONS A VIROLLE - 009 - CAMP ORBIT 2015;en service
-102;pmaleysson;20/12/2025;04-02-010;0402a0001;;44927;21/12/2023;;1;scotch jaune + gravé ces 010;03 22;;;Issu de la fiche de vie : MOUSQUETONS A VIROLLE - 002 2023 CT LIME VIS 2;en service
-103;pmaleysson;20/12/2025;04-02-011;0402a0001;;44927;21/12/2023;;0;scotch jaune + gravé ces 011;01 22;;;Issu de la fiche de vie : MOUSQUETONS A VIROLLE - 002 2023 CT LIME VIS 2;en service
-104;pmaleysson;20/12/2025;04-02-012;0402a0001;;43831;43831;;1;scotch jaune + gravé ces 012;;;;Issu de la fiche de vie :MOUSQUETON LIME VIS CLIMBING TECHNOLOGY;en service
-105;pmaleysson;20/12/2025;04-02-013;0402a0001;;43466;43466;;1;scotch jaune + gravé ces 013;;;;Issu de la fiche de vie : MOUSQUETON LIME VIS CLIMBING TECHNOLOGY;en service
-106;pmaleysson;20/12/2025;04-02-014;0402a0001;;43101;43101;;1;scotch jaune + gravé ces 014;;;;Issu de la fiche de vie :MOUSQUETON LIME VIS CLIMBING TECHNOLOGY;en service
-107;pmaleysson;20/12/2025;04-03-001;0403b0002;;;;;1;gravé ces 001;;;;Issu de la fiche de vie : MOUSQUETONS AUTOLOCK - 001 2020;en service
-108;pmaleysson;28/12/2024;04-03-002;0403a0001;20241127;45292;28/12/2024;;1;peinture jaune + gravé ces 002;;;;2 sur Ouistitis et 2 sur harnais ALP DESIGN;en service
-109;pmaleysson;20/12/2025;04-04-001;0404a0001;;39814;39814;;1;scotch jaune;;;;Issu de la fiche de vie : SPEEDY - SPEEDY;en service
-110;pmaleysson;20/12/2025;05-01-001;0501b0002;;40179;20/04/2011;;1;serflex jaune + gravé ces 001;;;;Issu de la fiche de vie : POULIE - 001 POULIE TANDEM;en service
-111;pmaleysson;20/12/2025;05-01-002;0501a0001;;39083;39083;;0;scotch jaune;;;;Issu de la fiche de vie : POULIE - 002 POULIE FIXE;en service
-112;pmaleysson;26/11/2025;05-03-001;0503a0001;20241114;45292;28/12/2024;;1;scotch jaune + gravé ces 001;;;;"Issue fiche de vie ""AUTRES - 001 Pulses""";en service
-113;pmaleysson;20/12/2025;05-04-001;0504a0001;;39083;39083;;1;scotch jaune;;;;Issu de la fiche de vie : COINCEUR - COINCEUR;en service
+93;pmaleysson;20/12/2025;04-02-001;0402a0001;;44562;17/04/2023;#NOM?;1;scotch jaune + gravé ces 001;06  22;;;Issu de la fiche de vie : MOUSQUETONS A VIROLLE - 001 2023 CT LIME VIS I;en service
+94;pmaleysson;20/12/2025;04-02-002;0402a0001;;44927;21/12/2023;#NOM?;0;scotch jaune + gravé ces 002;07 22;;;Issu de la fiche de vie : MOUSQUETONS A VIROLLE - 002 2023 CT LIME VIS II;en service
+95;pmaleysson;20/12/2025;04-02-003;0402a0001;;45292;23/03/2024;#NOM?;0;scotch jaune + gravé ces 003;;;;Issu de la fiche de vie : MOUSQUETONS A VIROLLE - 002 2023 CT LIME VIS II;en service
+96;pmaleysson;20/12/2025;04-02-005;0402b0002;20231219;44927;18/04/2016;#NOM?;1;scotch jaune + gravé ces 005;;;;Issu de la fiche de vie : MOUSQUETONS A VIROLLE - 005 2023 CT LIME VIS III;en service
+97;pmaleysson;20/12/2025;04-02-004;0402a0001;;42370;21/12/2023;#NOM?;1;scotch jaune + gravé ces 004;05 23;;;Issu de la fiche de vie : MOUSQUETONS A VIROLLE - 004 - CAMP ORBIT;en service
+98;pmaleysson;20/12/2025;04-02-006;0402a0001;20241114;45292;28/12/2024;#NOM?;1;scotch jaune + gravé ces 006;0d 01;;;Issu de la fiche de vie : MOUSQUETONS A VIROLLE - 006 - 2023 CT LIME VIS III;en service
+99;pmaleysson;20/12/2025;04-02-007;0402a0001;20240726;45292;45330;#NOM?;1;scotch jaune + gravé ces 007;0c 10;;;Issu de la fiche de vie : MOUSQUETONS A VIROLLE - 007 2024 CT LIME;en service
+100;pmaleysson;20/12/2025;04-02-008;0402b0002;;46023;43010;#NOM?;1;scotch jaune + gravé ces 008;;;;Issu de la fiche de vie : MOUSQUETONS A VIROLLE - 008 2017 CAMP ORBIT;en service
+101;pmaleysson;20/12/2025;04-02-009;0402b0002;;41640;42005;#NOM?;0;scotch jaune + gravé ces 009;23 15;;;Issu de la fiche de vie : MOUSQUETONS A VIROLLE - 009 - CAMP ORBIT 2015;en service
+102;pmaleysson;20/12/2025;04-02-010;0402a0001;;44927;21/12/2023;#NOM?;1;scotch jaune + gravé ces 010;03 22;;;Issu de la fiche de vie : MOUSQUETONS A VIROLLE - 002 2023 CT LIME VIS 2;en service
+103;pmaleysson;20/12/2025;04-02-011;0402a0001;;44927;21/12/2023;#NOM?;0;scotch jaune + gravé ces 011;01 22;;;Issu de la fiche de vie : MOUSQUETONS A VIROLLE - 002 2023 CT LIME VIS 2;en service
+104;pmaleysson;20/12/2025;04-02-012;0402a0001;;43831;43831;#NOM?;1;scotch jaune + gravé ces 012;;;;Issu de la fiche de vie :MOUSQUETON LIME VIS CLIMBING TECHNOLOGY;en service
+105;pmaleysson;20/12/2025;04-02-013;0402a0001;;43466;43466;#NOM?;1;scotch jaune + gravé ces 013;;;;Issu de la fiche de vie : MOUSQUETON LIME VIS CLIMBING TECHNOLOGY;en service
+106;pmaleysson;20/12/2025;04-02-014;0402a0001;;43101;43101;#NOM?;1;scotch jaune + gravé ces 014;;;;Issu de la fiche de vie :MOUSQUETON LIME VIS CLIMBING TECHNOLOGY;en service
+107;pmaleysson;20/12/2025;04-03-001;0403b0002;;;;#NOM?;1;gravé ces 001;;;;Issu de la fiche de vie : MOUSQUETONS AUTOLOCK - 001 2020;en service
+108;pmaleysson;28/12/2024;04-03-002;0403a0001;20241127;45292;28/12/2024;#NOM?;1;peinture jaune + gravé ces 002;;;;2 sur Ouistitis et 2 sur harnais ALP DESIGN;en service
+109;pmaleysson;20/12/2025;04-04-001;0404a0001;;39814;39814;#NOM?;1;scotch jaune;;;;Issu de la fiche de vie : SPEEDY - SPEEDY;en service
+110;pmaleysson;20/12/2025;05-01-001;0501b0002;;40179;20/04/2011;#NOM?;1;serflex jaune + gravé ces 001;;;;Issu de la fiche de vie : POULIE - 001 POULIE TANDEM;en service
+111;pmaleysson;20/12/2025;05-01-002;0501a0001;;39083;39083;#NOM?;0;scotch jaune;;;;Issu de la fiche de vie : POULIE - 002 POULIE FIXE;en service
+112;pmaleysson;26/11/2025;05-03-001;0503a0001;20241114;45292;28/12/2024;#NOM?;1;scotch jaune + gravé ces 001;;;;"Issue fiche de vie ""AUTRES - 001 Pulses""";en service
+113;pmaleysson;20/12/2025;05-04-001;0504a0001;;39083;39083;#NOM?;1;scotch jaune;;;;Issu de la fiche de vie : COINCEUR - COINCEUR;en service
+114;pmaleysson;30/05/2026;01-01-032;0101c0003;20240726;45292;28/12/2024;#NOM?;0;scotch jaune + 12/24 - type b - ces - 032 - 41m;;;41;Issue de la corde 01-01-018, trace de marqueur au milieu;en service
+115;pmaleysson;29/06/2026;02-01-008;0201b0002;20260702;46023;29/06/2026;#NOM?;0;grave ces 008 + scotch jaune;;26c0723947950;;;en service
+116;pmaleysson;29/06/2026;02-01-009;0201b0002;20260702;46082;29/06/2026;#NOM?;0;grave ces 009 + scotch jaune;;26a0707197493;;;en service
+117;pmaleysson;29/06/2026;02-01-010;0201b0002;20260702;46082;29/06/2026;#NOM?;0;grave ces 010 + scotch jaune;;26c0723947941;;;en service
+118;pmaleysson;29/06/2026;02-01-011;0201b0002;20260702;46082;29/06/2026;#NOM?;0;grave ces 011 + scotch jaune;;26c0723947946;;;en service
+119;pmaleysson;29/06/2026;02-01-012;0201b0002;20260702;46082;29/06/2026;#NOM?;0;grave ces 012 + scotch jaune;;26c0723947945;;;en service
+120;pmaleysson;29/06/2026;02-01-013;0201a0001;20260702;46174;29/06/2026;#NOM?;0;grave ces 013 + scotch jaune;;26f0741995576;;;en service
+121;pmaleysson;29/06/2026;02-02-002;0202a0001;20260702;46054;29/06/2026;#NOM?;0;grave ces 002 + scotch jaune;;26b0714066090;;;en service
+122;pmaleysson;46088;02-01-014;0201a0001;20260702;46023;46088;#NOM?;0;grave ces 014 + scotch jaune;;26f0741995852;;;en service
+123;pmaleysson;46347;04-03-003;0403c0003;20261120;44531;46347;#NOM?;1;gravé ces 003;;;;;en service
+124;pmaleysson;46088;02-01-015;0201b0002;20261120;46327;46347;#NOM?;0;gravé ces 015;;26I0765521635;;;en service
+125;pmaleysson;46347;02-04-013;0204a0001;20260702;46082;46347;#NOM?;0;gravé CES 013 + serflex jaune;;26C0029388124;;;en service
+126;pmaleysson;46347;02-04-014;0204a0001;FACTURE MATHILDE;45047;46347;#NOM?;0;gravé CES 014 + serflex jaune;;23E0021572116;;;en service
+127;pmaleysson;46347;04-01-009;0401f0006;20261120;46113;46347;#NOM?;1;Scotch jaune + gravé ces 009;0H03;;;;en service
+128;pmaleysson;46347;05-03-002;0503a0001;20261120;46113;46347;#NOM?;1;Scotch jaune + gravé ces 002;;;;;en service
+129;pmaleysson;46347;02-03-002;0203d0004;20261120;46174;46347;#NOM?;0;gravé ces 002;;26E0736229042;;;en service
+130;pmaleysson;46347;02-03-013;0203d0004;20261120;46113;46347;#NOM?;0;gravé ces 013;;26D0724809069;;;en service
+131;pmaleysson;46347;01-01-033;0101c0003;20260702;46082;46347;#NOM?;1;scotch jaune + 03/26 - type b - ces - 033 - 77m;;001A02607926;77;;en service
+132;pmaleysson;46347;01-01-034;0101c0003;20260702;46082;46347;#NOM?;1;scotch jaune + 03/26 - type b - ces - 034 - 22m;;001A02607926;22;;en service
+133;pmaleysson;46347;01-01-035;0101c0003;20241114;45292;28/12/2024;#NOM?;0;scotch jaune + 12/24 - type b - ces - 035 - 26m;;;26;Issue de la corde 01-01-002, tonche;en service
+134;pmaleysson;46347;03-01-010;0301a0001;20261120;46204;46347;#NOM?;1;scotch jaune marqué 010;;001A02718926;;;en service

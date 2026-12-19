@@ -40,3 +40,6 @@ Cle primaire;Code modele;Fabriquant;Modele;Duree de vie;Marquage ce;Type materie
 39;0502a0001;petzl;micro traxion;;1;poulie bloqueur
 40;0503a0001;petzl;pulse 8mm;;1;pulse
 41;0504a0001;simond;chock;;0;coinceur
+42;0401f0006;skylotec;lime s;;1;mousqueton droit
+43;0403c0003;camp;d pro 3lock;;1;mousqueton autolock
+44;0203d0004;petzl;superavanti;10;0;harnais
